@@ -57,6 +57,7 @@ ignore = [
 [tool.ruff.lint.extend-per-file-ignores]
 "docs/*" = [
     "INP001", # (File `docs/*.py` is part of an implicit namespace package. Add an `__init__.py`.) - Docs are not modules
+    "PLC0415", # (`import` should be at the top-level of a file) - Sphinx config imports lazily
 ]
 "tests/*" = [
     "INP001", # (File `tests/*.py` is part of an implicit namespace package. Add an `__init__.py`.) - Tests are not modules
